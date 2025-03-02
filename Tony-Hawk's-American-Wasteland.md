@@ -30,16 +30,16 @@ Save file status MUST be unpacked or the patch will not apply correctly.
 ## Step 2: Patching
 Next you can apply the patch using the following XePatcher command:
 ```
-XePatcher.exe -p <Stage1\TonyHawksAmericanWasteland\BadUpdateExploit.asm> -proc ppc --defsym <build flavor>=1 --defsym TONY_HAWK_AW=1 --include "<common folder>"
+XePatcher.exe -p <Stage1\TonyHawksAmericanWasteland\BadUpdateExploit.asm> -proc ppc -bin <hack_xbox.prk file> --defsym <build flavor>=1 --defsym TONY_HAWK_AW=1 --include "<common folder>"
 
-Ex: XePatcher.exe -p "X:\Xbox360BadUpdate\Stage1\TonyHawksAmericanWasteland\BadUpdateExploit.asm" -proc ppc --defsym RETAIL_BUILD=1 --defsym TONY_HAWK_AW=1 --include "X:\Xbox360BadUpdate\Common"
+Ex: XePatcher.exe -p "X:\Xbox360BadUpdate\Stage1\TonyHawksAmericanWasteland\BadUpdateExploit.asm" -proc ppc -bin "X:\Xbox360BadUpdate\Stage1\TonyHawksAmericanWasteland\Retail\hack_xbox.prk" --defsym RETAIL_BUILD=1 --defsym TONY_HAWK_AW=1 --include "X:\Xbox360BadUpdate\Common"
 ```
 See [Build Configuration](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Compiling#build-configuration) for possible values for the `build flavor` parameter.
 
 ## Step 3: Re-packing and rebuilding the save file
 Next you must re-pack and fix the checksums on the save file using the following command:
 ```
-python TonyHawkSaveSigner.py thaw xbox360 <save file>
+python TonyHawkSaveSigner.py thaw xbox360 <hack_xbox.prk file>
 ```
 
 You should get the following output:
@@ -50,6 +50,9 @@ Header checksum: Valid
 Data checksum: Fixed
 Successfully signed 'hack_xbox.prk'
 ```
+
+> [!NOTE]
+> Once you repack the hack_xbox.prk save file you cannot re-apply the patch to it without first unpacking it. If you need to apply the patch multiple times (i.e.: during development/testing) it's recommended to use the -o parameter for XePatcher to save the patched file with a new name (leaving the original bin file untouched).
 
 Finally, you can use your Xbox 360 container/game save tool to inject the hack_xbox.prk file back into the "Hack Xbox-Park" container file. Note the file inside of the container must have its original file name (ie: you want to replace the file in the container and not inject the hack_xbox.prk file as a new file). **You MUST also resign the container file after modifying it or it will show up as damaged/corrupted.**
 
