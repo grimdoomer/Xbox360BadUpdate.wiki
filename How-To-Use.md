@@ -12,7 +12,7 @@ Start by plugging the USB stick in a PC and formatting it to FAT32. Next downloa
 
 ![image](https://github.com/user-attachments/assets/879610da-3f67-44de-bbef-9660743ec6e6)
 
-Next you'll need to place your unsigned executable file into the BadUpdatePayload folder and name it "default.xex" (replace any existing file that may be there). This can be any executable file you want (ex: FreeStyleDash, etc.), ideally someone would eventually write a post-exploit payload to add in all the quality of life patches you get when using the RGH exploit and you'd use this executable. **Regardless of what executable you use it must be in retail format and have all restrictions removed from it**. You can achieve this by using the following XexTool command:
+Next you'll need to place your unsigned executable file into the BadUpdatePayload folder and name it "default.xex" (replace any existing file that may be there). This can be any executable file you want (ex: BootXell.xex, etc.), ideally someone would eventually write a post-exploit payload to add in all the quality of life patches you get when using the RGH exploit and you'd use this executable. **Regardless of what executable you use it must be in retail format and have all restrictions removed from it**. You can achieve this by using the following XexTool command:
 ```
 XexTool.exe -m r -r a <xex file>
 ```
