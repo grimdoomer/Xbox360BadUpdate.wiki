@@ -58,7 +58,7 @@ X|X
 ```
 Indicates stage 2 has started running.
 
-### Stage 3
+### Stage 3 (part 1)
 ```
 O|O
 O|X
@@ -69,4 +69,42 @@ Indicates stage 3 has started running.
 O|X  X|O
 X|O  O|X
 ```
-Either diagonal segments indicate the block write race condition has been won. When stage 3 is executing it will periodically alternate diagonal patterns to indicate when a block write has occurred. 
+Either diagonal segments indicate the block write race condition has been won. When stage 3 is executing it will periodically alternate diagonal patterns to indicate when a block write has occurred. This pattern will likely flash many times before the exploit triggers successfully.
+
+```
+G|G
+G|X
+```
+Stage 3 has completed the exploitation process and will attempt to run stage 4 in hypervisor mode.
+
+### Stage 4
+```
+O|O
+O|O
+```
+Stage 4 payload has started running.
+
+### Stage 3 (part 2)
+```
+G|G
+G|G
+```
+Stage 4 has completed successfully and the exploit process is completed.
+
+## Error Codes
+If something goes wrong during the stage 3 part of the exploit that prevents it from running a system error screen will be shown with a number on it. The meaning of each number is indicated below.
+
+![image](https://github.com/user-attachments/assets/feaeca5a-05fc-46b3-994f-9c378f7719f2)
+
+|Error Code|Meaning|
+|----|----|
+|00, 01, 02|Failed to open or read update_data.bin from the BadUpdatePayload folder. Most likely the file is missing, corrupt, or the USB stick could not be read.|
+|03, 04, 05|Failed to open or read BadUpdateExploit-4thStage.bin from the BadUpdatePayload folder. Most likely the file is missing, corrupt, or the USB stick could not be read.|
+|06, 07, 08|Failed to lock and thrash CPU L2 cache.|
+|09, 10|Failed to obtain ciphertext for malicious data.|
+|11, 12, 13, 14, 15|Out of memory when allocating space for various update buffers.|
+|16|Failed to open or read xke_update.bin from the BadUpdatePayload folder. Most likely the file is missing, corrupt, or the USB stick could not be read.|
+|17|Failed to create payload worker thread.|
+|18|Stage 4 exploit payload failed to run.|
+
+It's extremely rare that these errors will appear and are most likely to missing or corrupt files on the USB stick.
