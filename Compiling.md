@@ -24,7 +24,7 @@ If compilation is successful the exploit files will be put into the folder locat
 
 # Stage 1 (game specific)
 Stage 1 is game dependent, see the following pages for how to compile stage 1 for each of the supported games.
-- Tony Hawk's American Wasteland
+- [Tony Hawk's American Wasteland](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Tony-Hawk's-American-Wasteland)
 
 # Stage 2/3/4
 > [!NOTE]
