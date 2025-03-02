@@ -5,9 +5,22 @@ At a minimum you'll need the following tools which can be found in the Tools.zip
 - XePatcher v3.1 (or newer)
 
 # Build Script
-There's quite a few steps to build the exploit from source so I created a `build_exploit.bat` file which can be used to automate most of the compilation process. To use the batch file you'll need to extract the Tools.zip archive found in the releases section into the Xbox360BadUpdate repository folder such that XePatcher.exe can be found at the following path: `\Xbox360BadUpdate\Tools\XePatcher\XePatcher.exe`.
+There's quite a few steps to build the exploit from source so I created a batch script `build_exploit.bat` which can be used to automate most of the compilation process. To use the batch file you'll need to extract the Tools.zip archive found in the releases section into the Xbox360BadUpdate repository folder such that XePatcher.exe can be found at the following path: `\Xbox360BadUpdate\Tools\XePatcher\XePatcher.exe`.
 
-Next you can run the batch file in a command prompt window (no additional arguments needed) and it'll automate the compilation process and put the compiled exploit files into the folder located at `\Xbox360BadUpdate\bin\RETAIL_BUILD`. **You will still need to patch the game save files manually.** Instructions for how to patch the game save files can be found in the [Stage 1](#stage-1) section. You can ignore all other sections if you used the batch script.
+Next you can run the batch file in a command prompt window with the following arguments:
+```
+build_exploit.bat <target game> [build flavor]
+
+Arguments:
+  <target game> = game to compile exploit files for:
+    THAW - Tony Hawk's American Wasteland
+
+  [build flavor] = optional, specifies the build flavor (defaults to RETAIL_BUILD if argument not provided)
+    RETAIL_BUILD - Build for retail 17559 kernel
+    DEBUG_BUILD - Build for user defined kernel version
+```
+
+If compilation is successful the exploit files will be put into the folder located at `\Xbox360BadUpdate\bin\<build flavor>\<game>`, ex: `\Xbox360BadUpdate\bin\RETAIL_BUILD\TonyHawksAmericanWasteland`. **You will still need to patch the game save files manually.** Instructions for how to patch the game save files can be found in the [Stage 1](#stage-1) section. You can ignore all other sections if you used the batch script.
 
 # Stage 1 (game specific)
 Stage 1 is game dependent, see the following pages for how to compile stage 1 for each of the supported games.
@@ -46,11 +59,11 @@ Some of the stages require additional command line arguments that control how th
 
 ## Build Flavor
 Used to target retail or debug configurations. Possible values:
-- `RETAIL_BUILD`: build for retail consoles.
-- `DEBUG_BUILD`: build for debugging/testing.
+- `RETAIL_BUILD`: build for retail 17559 kernel.
+- `DEBUG_BUILD`: build for user defined kernel version.
 
 > [!NOTE]
-> The debug configuration is used for development/testing builds. This configuration would be used if you wanted to target another kernel/hv version and would require additional configuration files be setup with kernel/hv version specific addresses.
+> The debug configuration is used for development/testing builds on arbitrary kernel versions. This configuration would be used if you wanted to target another kernel/hv version and would require additional configuration files be setup with kernel/hv version specific addresses.
 
 ## Target Game
 Chooses which game to target when building. Possible values:
