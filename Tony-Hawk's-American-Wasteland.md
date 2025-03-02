@@ -6,15 +6,6 @@ A modified version of the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer
 > [!NOTE]
 > The exploit is based around the release version of the game. I don't believe a title update was every released for this game but if one was you'll need to clear that from your HDD before running the exploit.
 
-## Save Game Exploit
-To run the bad update exploit using the pre-made exploit files found in the releases section follow these steps:
-1. Plug a USB stick into your PC and format it as Fat32. Warning: this will erase all data currently on the USB stick.
-2. Download the BadUpdateExploit-USB-Retail.zip archive from the releases section and extract the contents to the root of the USB stick. The Content and BadUpdatePayload folders should be in the root of the USB stick.
-3. Copy your homebrew default.xex file into the BadUpdatePayload folder on the USB stick. The xex file must be in retail format and have all restrictions removed.
-4. Plug the USB stick into your Xbox 360 console, sign into the "Player 1" profile, and launch Tony Hawk's American Wasteland. If the "Player 1" profile doesn't show up you either formatted the USB stick incorrectly or the folder structure is incorrect (the Content and BadUpdatePayload folders should be in the root of the USB stick).
-5. At the main menu choose "Free skate" and once you get to the level select screen go to the very bottom of the level list and choose "custom park" and load the "Hack Xbox" park file.
-6. Press "start game" and the exploit should trigger during the loading screen. It can take up to 20 minutes for the exploit to run before launching your homebrew default.xex file. See TODO for information on what the ring of light colors mean and how to tell if the exploit was successful or not.
-
 # Compiling
 To compile the patch file and build the game save files you'll need XePatcher 3.1 (or newer) which can be found in the Tools.zip archive in the Releases section, and the TonyHawkSaveSigner.py python script found in the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer/TonyHawksProStrcpy) repository. 
 
