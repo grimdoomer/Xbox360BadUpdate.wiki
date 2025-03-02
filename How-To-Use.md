@@ -20,7 +20,11 @@ XexTool.exe -m r -r a <xex file>
 For demonstration purposes a sample unsigned executable file has been provided in the BadUpdatePayload folder.
 
 ### Loading the Hacked Game Save
-Next plug the USB stick into your Xbox 360 console, power it on, sign into the player 1 profile, and launch the game you'll be using for the exploit. The next steps are game specific so follow the steps for the game you're using. Once the exploit process starts the ring of light on the console will flash different colors and patterns
+Next plug the USB stick into your Xbox 360 console, power it on, sign into the player 1 profile, and launch the game you'll be using for the exploit. The next steps are game specific so follow the steps for the game you're using. 
+
+Once the exploit process starts the ring of light on the console will flash different colors and patterns which are explained below. When the exploit finishes the ring of light will light up all segments in green and run your unsigned executable file. The exploit only has a 30% success rate and can take up to 20 minutes to trigger successfully. If 20 minutes has passed and the exploit hasn't triggered you'll need to reboot your console and restart the process. You may need to do this a few times before the exploit triggers successfully.
+
+It's possible (although extremely rare) your console will display a fatal error screen with a number on it. This is a debug feature of the exploit to tell the user something went wrong. The "Error Code" section below will explain what each of the error code values mean.
 
 #### Tony Hawk's American Wasteland
 1. Run Tony Hawk's American Wasteland. Once at the main menu select "High Score/Free Skate", if you're asked to load last game progress select "no". Continue through the menu screens until you get to the level select screen. 
@@ -30,3 +34,39 @@ Next plug the USB stick into your Xbox 360 console, power it on, sign into the p
 ## LED Patterns and Meanings
 While the exploit is running it will flash different colors and patterns on the console's ring of light to indicate progress. The following section breaks down what the different patterns and colors mean. Note: if you're running this on a slim console the ring of light doesn't have orange LEDs so the patterns will always be green in color. However, the meaning of the patterns are still valid (just ignore the colors).
 
+The following image shows the number values associated with each LED segment on the ring of light. Regardless of the orientation of your console (standing vs laying flat) the LED segment representing the player 1 controller will always be #1.
+
+![image](https://github.com/user-attachments/assets/46ec3dda-bcfd-4c36-9ea7-b9c9c315c967)
+
+The following ascii pattern will be used to indicate which segments are lit by what colors, where O=orange, G=green, X=not lit. For example, the pattern displayed above where segment #1 is lit green would be indicated by the following pattern:
+```
+G|X
+X|X
+```
+
+### Stage 1
+```
+O|X
+X|X
+```
+Indicates stage 1 (the game save exploit) has achieved ROP execution.
+
+### Stage 2
+```
+O|O
+X|X
+```
+Indicates stage 2 has started running.
+
+### Stage 3
+```
+O|O
+O|X
+```
+Indicates stage 3 has started running.
+
+```
+O|X  X|O
+X|O  O|X
+```
+Either diagonal segments indicate the block write race condition has been won. When stage 3 is executing it will periodically alternate diagonal patterns to indicate when a block write has occurred. 
