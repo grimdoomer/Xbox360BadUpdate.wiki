@@ -1,4 +1,4 @@
-A modified version of the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer/TonyHawksProStrcpy) can be used with the Xbox 360 version of Tony Hawk's American Wasteland to run the bad update exploit. The following sections contain information on how to run and compile the Tony Hawk's American Wasteland game save files for use with the bad update exploit.
+A modified version of the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer/TonyHawksProStrcpy) exploit can be used with the Xbox 360 version of Tony Hawk's American Wasteland to run the bad update exploit. The following sections contain information on how to run and compile the Tony Hawk's American Wasteland game save files for use with the bad update exploit.
 
 > [!NOTE]
 > Currently only the NTSC version of Tony Hawk's American Wasteland is supported.
@@ -25,7 +25,7 @@ Save status: packed
 Save is now unpacked
 ```
 
-Save file status MUST be unpacked or the patch will not apply correctly.
+**Save file status MUST be unpacked or the patch will not apply correctly**.
 
 ## Step 2: Patching
 Next you can apply the patch using the following XePatcher command:
@@ -51,7 +51,7 @@ Data checksum: Fixed
 Successfully signed 'hack_xbox.prk'
 ```
 
-> [!NOTE]
+> [!WARNING]
 > Once you repack the hack_xbox.prk save file you cannot re-apply the patch to it without first unpacking it. If you need to apply the patch multiple times (i.e.: during development/testing) it's recommended to use the -o parameter for XePatcher to save the patched file with a new name (leaving the original bin file untouched).
 
 Finally, you can use your Xbox 360 container/game save tool to inject the hack_xbox.prk file back into the "Hack Xbox-Park" container file. Note the file inside of the container must have its original file name (ie: you want to replace the file in the container and not inject the hack_xbox.prk file as a new file). **You MUST also resign the container file after modifying it or it will show up as damaged/corrupted.**
