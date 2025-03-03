@@ -27,7 +27,7 @@ Stage 1 is game dependent, see the following pages for how to compile stage 1 fo
 - [Tony Hawk's American Wasteland](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Tony-Hawk's-American-Wasteland)
 
 # Stage 2/3/4
-> [!NOTE]
+> [!IMPORTANT]
 > If you make changes to the stage 2 data segment you will need to recompile and rebuild the game save files as the stage 2 data segment is embedded into the game save exploit.
 
 Stage 2, 3, and 4 can be compiled using the following command:
