@@ -1,5 +1,5 @@
 This section contains information on how to run the exploit and what the various LED patterns mean while it's running. This exploit can be triggered using one of the following games:
-- Tony Hawk's American Wasteland (NTSC)
+- Tony Hawk's American Wasteland (NTSC/PAL/RF see [here](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Tony-Hawk's-American-Wasteland#compatible-versions) for more info)
 
 ## Running the Exploit
 To run the exploit you will need the following:
