@@ -1,10 +1,19 @@
 A modified version of the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer/TonyHawksProStrcpy) exploit can be used with the Xbox 360 version of Tony Hawk's American Wasteland to run the bad update exploit. The following sections contain information on how to run and compile the Tony Hawk's American Wasteland game save files for use with the bad update exploit.
 
 > [!NOTE]
-> Currently only the NTSC version of Tony Hawk's American Wasteland is supported.
-
-> [!NOTE]
 > The exploit is based around the release version of the game. I don't believe a title update was every released for this game but if one was you'll need to clear that from your HDD before running the exploit.
+
+# Compatible Versions
+You can tell if your version of the game is compatible by checked the disc ID printed on the right side of the disc underneath the trademark text:
+
+![image](https://github.com/user-attachments/assets/ffecf53f-9e91-455c-953b-58ea074b540a)
+
+The following versions/regions of the game have been confirmed to work:
+- NTSC 81053.206.US
+- PAL 81053.101.EU
+
+>[!TIP]
+> If your version/region of the game isn't listed above it may still work with the exploit but it hasn't been confirmed. The only way to know is to **try it yourself**. If you run the exploit and the LEDs reach the [stage 2 indicator](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/How-To-Use#stage-2) or further then it's most likely compatible and will work.
 
 # Compiling
 To compile the patch file and build the game save files you'll need XePatcher 3.1 (or newer) which can be found in the Tools.zip archive in the Releases section, and the TonyHawkSaveSigner.py python script found in the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer/TonyHawksProStrcpy) repository. 
