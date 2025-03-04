@@ -4,6 +4,9 @@ A modified version of the [Tony Hawk's Pro Strcpy](https://github.com/grimdoomer
 > The exploit is based around the release version of the game. I don't believe a title update was every released for this game but if one was you'll need to clear that from your HDD before running the exploit.
 
 # Compatible Versions
+> [!IMPORTANT]
+> The exploit only works with the Xbox 360 version of Tony Hawk's American Wasteland. The Original Xbox version will **not** work for this.
+
 You can tell if your version of the game is compatible by checked the disc ID printed on the right side of the disc underneath the trademark text:
 
 ![image](https://github.com/user-attachments/assets/ffecf53f-9e91-455c-953b-58ea074b540a)
