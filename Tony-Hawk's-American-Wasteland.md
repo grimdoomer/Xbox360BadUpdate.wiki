@@ -12,6 +12,7 @@ You can tell if your version of the game is compatible by checked the disc ID pr
 ![image](https://github.com/user-attachments/assets/ffecf53f-9e91-455c-953b-58ea074b540a)
 
 The following versions/regions of the game have been confirmed to work:
+- NTSC 81053.101.US
 - NTSC 81053.206.US
 - PAL 81053.101.EU
 
