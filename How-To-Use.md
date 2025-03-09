@@ -1,5 +1,6 @@
 This section contains information on how to run the exploit and what the various LED patterns mean while it's running. This exploit can be triggered using one of the following games:
 - Tony Hawk's American Wasteland (NTSC/PAL/RF see [here](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Tony-Hawk's-American-Wasteland#compatible-versions) for how to identify your version/region)
+- Rock Band Blitz (arcade trial or full game, see [here](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Rock-Band-Blitz) for more information)
 
 ## Running the Exploit
 To run the exploit you will need the following:
@@ -21,6 +22,11 @@ XexTool.exe -m r -r a <xex file>
 
 For demonstration purposes a sample unsigned executable file has been provided in the BadUpdatePayload folder.
 
+### Disconnecting from Xbox Live
+Running this exploit while you are connected to Xbox Live can result in a permanent console ban.
+
+Before running this exploit, unplug any ethernet cables and forget any saved Wi-Fi network from the Network Settings in the Dashboard.
+
 ### Loading the Hacked Game Save
 Next plug the USB stick into your Xbox 360 console, power it on, sign into the player 1 profile, and launch the game you'll be using for the exploit. The next steps are game specific so follow the steps for the game you're using. 
 
@@ -32,6 +38,14 @@ It's possible (although extremely rare) your console will display a system error
 1. Run Tony Hawk's American Wasteland. Once at the main menu select "High Score/Free Skate", if you're asked to load last game progress select "no". Continue through the menu screens until you get to the level select screen. 
 
 2. Once there scroll to the very end of the list and select the "Created Park" option, and then "Load Park". When asked if you want to replace unsaved park, select yes. The game will scan your storage devices for save files and you should see "Hack Xbox" in the list of available custom parks. Select the "Hack Xbox" park file, after the save file is loaded select the "Play Park" option and the exploit process will begin.
+
+#### Rock Band Blitz
+> [!WARNING]
+> If you have a collection of Rock Band 1, 2 or 3 DLC or custom songs, please move them to another drive and keep that drive disconnected when running the exploit.
+
+1. Run Rock Band Blitz. Once you're at the title screen, press A. You should see "Running exploit..." and the exploit process will begin. The menu will continue animating and the music will keep playing.
+
+If it freezes, see the [game-specific page](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Rock-Band-Blitz) for more information.
 
 ## LED Patterns and Meanings
 While the exploit is running it will flash different colors and patterns on the console's ring of light to indicate progress. The following section breaks down what the different patterns and colors mean. 
