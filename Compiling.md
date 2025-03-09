@@ -14,6 +14,7 @@ build_exploit.bat <target game> [build flavor]
 Arguments:
   <target game> = game to compile exploit files for:
     THAW - Tony Hawk's American Wasteland
+    RBB - Rock Band Blitz
 
   [build flavor] = optional, specifies the build flavor (defaults to RETAIL_BUILD if argument not provided)
     RETAIL_BUILD - Build for retail 17559 kernel
@@ -25,6 +26,7 @@ If compilation is successful the exploit files will be put into the folder locat
 # Stage 1 (game specific)
 Stage 1 is game dependent, see the following pages for how to compile stage 1 for each of the supported games.
 - [Tony Hawk's American Wasteland](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/Tony-Hawk's-American-Wasteland)
+- Rock Band Blitz (TBA)
 
 # Stage 2/3/4
 > [!IMPORTANT]
@@ -68,3 +70,4 @@ Used to target retail or debug configurations. Possible values:
 ## Target Game
 Chooses which game to target when building. Possible values:
 - `TONY_HAWK_AW`: build for Tony Hawk's American Wasteland.
+- `RB_BLITZ`: build for Rock Band Blitz.
