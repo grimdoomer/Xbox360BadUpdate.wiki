@@ -30,6 +30,8 @@ Before running this exploit, unplug any ethernet cables and forget any saved Wi-
 ### Loading the Hacked Game Save
 Next plug the USB stick into your Xbox 360 console, power it on, sign into the player 1 profile, and launch the game you'll be using for the exploit. The next steps are game specific so follow the steps for the game you're using. 
 
+* Rock Band Blitz has no "Player 1" profile included, you can sign into any offline/local profile or run the game completely signed out.
+
 Once the exploit process starts the ring of light on the console will flash different colors and patterns which are explained below. When the exploit finishes the ring of light will light up all segments in green and run your unsigned executable file. The exploit only has a 30% success rate and can take up to 20 minutes to trigger successfully. If 20 minutes has passed and the exploit hasn't triggered you'll need to reboot your console and restart the process. You may need to do this a few times before the exploit triggers successfully.
 
 It's possible (although extremely rare) your console will display a system error screen with a number on it. This is a debug feature of the exploit to tell the user something went wrong. The "Error Code" section below will explain what each of the error code values mean.
