@@ -11,10 +11,9 @@ You can tell if your version of the game is compatible by checked the disc ID pr
 
 ![image](https://github.com/user-attachments/assets/ffecf53f-9e91-455c-953b-58ea074b540a)
 
-The following versions/regions of the game have been confirmed to work:
-- NTSC 81053.101.US
-- NTSC 81053.206.US
-- PAL 81053.101.EU
+The following versions/regions of the game have been confirmed to work (XX indicates the country code and can be ignored):
+- NTSC/PAL 81053.101.XX
+- NTSC/PAL 81053.206.XX
 
 >[!TIP]
 > If your version/region of the game isn't listed above it may still work with the exploit but it hasn't been confirmed. The only way to know is to **try it yourself**. If you run the exploit and the LEDs reach the [stage 2 indicator](https://github.com/grimdoomer/Xbox360BadUpdate/wiki/How-To-Use#stage-2) or further then it's most likely compatible and will work.
