@@ -35,6 +35,9 @@ Once the exploit process starts the ring of light on the console will flash diff
 It's possible (although extremely rare) your console will display a system error screen with a number on it. This is a debug feature of the exploit to tell the user something went wrong. The "Error Code" section below will explain what each of the error code values mean.
 
 #### Tony Hawk's American Wasteland
+> [!IMPORTANT]
+> Regardless of the region of the game used you must set your console's system language to english or the exploit will not work.
+
 1. Run Tony Hawk's American Wasteland. Once at the main menu select "High Score/Free Skate", if you're asked to load last game progress select "no". Continue through the menu screens until you get to the level select screen. 
 
 2. Once there scroll to the very end of the list and select the "Created Park" option, and then "Load Park". When asked if you want to replace unsaved park, select yes. The game will scan your storage devices for save files and you should see "Hack Xbox" in the list of available custom parks. Select the "Hack Xbox" park file, after the save file is loaded select the "Play Park" option and the exploit process will begin.
